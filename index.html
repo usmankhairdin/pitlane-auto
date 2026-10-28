@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" id="page-scroll">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#174ce5">
+  <meta name="description" content="Pitlane Auto: a considered starting point for vehicle servicing. Compare sample service scopes and prepare an unsent workshop enquiry.">
+  <title>Pitlane Auto — Your car. Our focus.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/mark.svg">
+  <link rel="preload" href="assets/fonts/barlow-condensed-semibold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/lenis.css?v=2f668ae84a">
+  <link rel="stylesheet" href="assets/css/pitlane.css?v=3686dc7ae5">
+  <script defer src="assets/js/lenis-1.3.27.min.js?v=80f53e77f1"></script>
+  <script defer src="assets/js/pitlane.js?v=9303f43d4c"></script>
+</head>
+<body id="top">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="icon-wheel" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><circle cx="20" cy="20" r="8"/><path d="M20 4v8m16 8h-8M20 36v-8M4 20h8"/></symbol>
+  </defs></svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#top" aria-label="Pitlane Auto home"><span class="brand-mark" aria-hidden="true"></span><span>Pitlane<span class="brand-auto">Auto</span></span></a>
+      <nav class="primary-nav" aria-label="Main navigation"><a href="#services">Services</a><a href="#approach">In the workshop</a><a href="#questions">Questions</a></nav>
+      <a class="button header-cta" href="#enquiry">Plan a service <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open navigation" hidden><span class="menu-slash"></span><span class="menu-slash"></span></button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation" hidden>
+    <div class="menu-scroll" id="menu-scroll"><div class="menu-content"><p class="menu-caption">Find your next step.</p><nav aria-label="Mobile navigation"><a href="#services">Services <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a><a href="#approach">In the workshop <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a><a href="#questions">Questions <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a><a href="#enquiry">Plan a service <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a></nav><p class="menu-note">Routine care. Clear conversations.<br> A better starting point for your car.</p></div></div>
+  </div>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-sign wrap"><h1 id="hero-title">Your car.<br> Our focus.</h1><div class="hero-copy"><p>From the everyday oil change to that sound you can’t quite place. Give your car the right kind of attention.</p><a class="button button-white" href="#services">Find your service <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div><span class="sign-line" aria-hidden="true"></span></div>
+      <figure class="hero-photo"><img src="assets/img/vehicle.jpg" alt="Dark saloon car travelling along an open road" width="1800" height="1200" fetchpriority="high"><figcaption>Care for the car. Confidence for the road.</figcaption></figure>
+      <div class="service-strip wrap"><span>Maintenance</span><span>Diagnostics</span><span>Repair enquiries</span><a class="text-action" href="#enquiry">Tell us what’s happening <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
+    </section>
+    <section class="services section wrap" id="services" aria-labelledby="services-title">
+      <div class="service-heading"><h2 id="services-title">Find your<br> service.</h2><p>Compare the scope before you enquire. Every vehicle is different; a workshop confirms the work, parts and quote after reviewing your car.</p></div>
+      <fieldset class="filters" id="service-filters" hidden><legend>What brings you in?</legend><div class="filter-options"><label><input type="radio" name="filter" value="all" checked><span>All services</span></label><label><input type="radio" name="filter" value="care"><span>Routine care</span></label><label><input type="radio" name="filter" value="concern"><span>A specific concern</span></label></div></fieldset>
+      <p class="result-count" id="result-count" role="status" hidden></p>
+      <div class="service-list">
+        <article class="service-row" data-category="care"><div class="service-name"><svg aria-hidden="true"><use href="#icon-wheel"/></svg><h3>Oil &amp; filter</h3></div><p>Discuss the right oil specification, replacement filter and service reminder for your vehicle.</p><div class="service-scope"><span>Maintenance</span><a class="text-action" href="#enquiry" data-service="Oil &amp; filter">Choose service <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div></article>
+        <article class="service-row" data-category="care"><div class="service-name"><svg aria-hidden="true"><use href="#icon-wheel"/></svg><h3>Seasonal check</h3></div><p>A starting scope covering tyres, visible fluid levels, lights, wipers and battery condition.</p><div class="service-scope"><span>Preventive check</span><a class="text-action" href="#enquiry" data-service="Seasonal check">Choose service <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div></article>
+        <article class="service-row" data-category="concern"><div class="service-name"><svg aria-hidden="true"><use href="#icon-wheel"/></svg><h3>Brakes &amp; tyres</h3></div><p>Describe a noise, vibration, uneven wear or braking concern. Inspection comes before a repair recommendation.</p><div class="service-scope"><span>Inspection first</span><a class="text-action" href="#enquiry" data-service="Brakes &amp; tyres">Choose service <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div></article>
+        <article class="service-row" data-category="concern"><div class="service-name"><svg aria-hidden="true"><use href="#icon-wheel"/></svg><h3>Warning lights</h3></div><p>Share the warning message and when it appears. Diagnostic findings help define the next step.</p><div class="service-scope"><span>Diagnostic enquiry</span><a class="text-action" href="#enquiry" data-service="Warning lights">Choose service <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div></article>
+      </div>
+      <p class="service-footnote">Unsure where to start? Choose “Help me decide” in your enquiry. This demo does not diagnose faults or give a fixed quote.</p>
+    </section>
+    <section class="approach section" id="approach" aria-labelledby="approach-title"><div class="approach-layout wrap">
+      <div class="vehicle-board"><div class="board-top"><span>A closer look</span><svg aria-hidden="true"><use href="#icon-wheel"/></svg></div><img src="assets/img/vehicle-plan.svg" width="600" height="580" alt="Original top-view car diagram marking the front, engine bay, wheels and rear lights"><p>One vehicle. A connected picture.</p></div>
+      <div class="approach-copy"><h2 id="approach-title">Know what’s<br> under the work.</h2><p>A useful workshop conversation starts with what you’ve noticed and ends with an agreed next step.</p><ul class="check-list"><li><svg aria-hidden="true"><use href="#icon-check"/></svg><div><h3>Start with the symptoms</h3><p>What changed, when it happens, and any recent service history.</p></div></li><li><svg aria-hidden="true"><use href="#icon-check"/></svg><div><h3>Understand the recommendation</h3><p>Ask which checks and parts are included, and what can wait.</p></div></li><li><svg aria-hidden="true"><use href="#icon-check"/></svg><div><h3>Agree before work begins</h3><p>Confirm the quote and availability directly with your chosen workshop.</p></div></li></ul><a class="text-action" href="#enquiry">Prepare the details <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
+    </div></section>
+    <section class="questions section wrap" id="questions" aria-labelledby="questions-title"><div class="faq-heading"><h2 id="questions-title">Before you<br> pull in.</h2><p>A few useful answers before you prepare an enquiry.</p><a class="text-action" href="#enquiry">Something else? <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div><div class="faq-list">
+      <details class="faq-item"><summary>Can I book an appointment here?<svg aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="faq-answer"><p>This is a website demonstration. The enquiry tool creates an unsent draft for you to copy. No appointment is booked and no information is sent to a workshop.</p></div></details>
+      <details class="faq-item"><summary>What should I include in an enquiry?<svg aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="faq-answer"><p>Your vehicle make, model and year; what you have noticed; and the service you are interested in. Avoid registration documents, payment details or other sensitive information.</p></div></details>
+      <details class="faq-item"><summary>Is a diagnostic check the same as a repair?<svg aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="faq-answer"><p>No. A diagnostic check helps identify a concern. Ask the workshop to explain its findings, any further checks and the proposed repair cost before approving work.</p></div></details>
+      <details class="faq-item"><summary>Why are there no fixed prices?<svg aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="faq-answer"><p>Parts, oil specifications and labour vary by vehicle and the work needed. This template shows service scopes rather than invented quotes. The business using it should publish its own accurate terms and prices.</p></div></details>
+      <details class="faq-item"><summary>What if my car may be unsafe to drive?<svg aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="faq-answer"><p>Do not use an enquiry draft as an emergency channel. If a vehicle may be unsafe, stop in a safe place and contact an appropriate local recovery or emergency service.</p></div></details>
+    </div></section>
+    <section class="enquiry section" id="enquiry" aria-labelledby="enquiry-title"><div class="enquiry-layout wrap"><div class="enquiry-copy"><h2 id="enquiry-title">Tell us<br> about your car.</h2><p>A little detail makes the first conversation easier. Choose a starting point and prepare your enquiry.</p><div class="draft-notice"><span class="notice-mark" aria-hidden="true">!</span><p>This demo creates an unsent draft. Nothing is booked, submitted or stored on a server.</p></div></div>
+      <div class="enquiry-sheet"><form id="enquiry-form"><h3>Your service enquiry</h3><p class="form-intro">No personal contact details needed for this demo.</p><div class="form-row"><label for="vehicle-make">Make &amp; model<input id="vehicle-make" name="vehicle" autocomplete="off" placeholder="e.g. Toyota Corolla" maxlength="80" required></label><label for="vehicle-year">Model year<input id="vehicle-year" name="year" inputmode="numeric" autocomplete="off" placeholder="e.g. 2020" pattern="[0-9]{4}" maxlength="4" required aria-describedby="year-help"><span class="field-help" id="year-help">Four digits, for example 2020.</span></label></div>
+        <fieldset class="service-choice"><legend>Service you’re considering</legend><div class="radio-grid"><label><input type="radio" name="service" value="Help me decide" checked><span>Help me decide</span></label><label><input type="radio" name="service" value="Oil &amp; filter"><span>Oil &amp; filter</span></label><label><input type="radio" name="service" value="Seasonal check"><span>Seasonal check</span></label><label><input type="radio" name="service" value="Brakes &amp; tyres"><span>Brakes &amp; tyres</span></label><label><input type="radio" name="service" value="Warning lights"><span>Warning lights</span></label></div></fieldset>
+        <label for="enquiry-message">What have you noticed? <span class="optional">Optional</span><textarea id="enquiry-message" name="message" rows="4" maxlength="1400" placeholder="Describe the sound, warning or service you have in mind."></textarea></label>
+        <p class="form-note">Keep payment information and sensitive vehicle documents out of your draft.</p><button class="button" id="prepare-draft" type="submit" disabled hidden>Prepare enquiry draft <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></button><noscript><p class="no-script-note">The draft tool needs JavaScript. You can still review the services and use these prompts to write your own enquiry. No information is sent.</p></noscript>
+      </form>
+      <section class="draft-result" id="draft-result" tabindex="-1" aria-labelledby="draft-title" hidden><h3 id="draft-title">Your draft is ready.</h3><p>Review and copy it. Nothing has been sent.</p><div class="draft-region"><div class="draft-scroll" id="draft-scroll" tabindex="0" aria-label="Unsent enquiry draft"><pre id="draft-text"></pre></div></div><div class="draft-actions"><button class="button" id="copy-draft" type="button">Copy draft <svg class="arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></button><button class="text-action" id="edit-draft" type="button">Edit details <svg class="arrow arrow-up" aria-hidden="true"><use href="#icon-arrow"/></svg></button></div><p id="copy-status" class="copy-status" role="status"></p></section></div>
+    </div></section>
+  </main>
+  <footer class="site-footer wrap" id="site-footer"><div class="footer-top"><a class="brand" href="#top" aria-label="Pitlane Auto home"><span class="brand-mark" aria-hidden="true"></span><span>Pitlane<span class="brand-auto">Auto</span></span></a><p>Ready for the road ahead.</p><a class="text-action" href="#top">Back to top <svg class="arrow arrow-up" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div><div class="footer-meta"><p>© 2026 Pitlane Auto. Fictional workshop demo.</p><p>Designed &amp; developed by <a class="author" href="https://www.usmankhairdin.com/"><strong>Usman Khair Din</strong></a></p><a class="licence-link" href="LICENSE">Template licence</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+PITLANE AUTO — THIRD-PARTY NOTICES
+
+Lenis 1.3.27 (unmodified local JS and companion CSS)
+Project: https://github.com/darkroomengineering/lenis
+Distribution: https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js
+CSS: https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.css
+Local: assets/js/lenis-1.3.27.min.js, assets/css/lenis.css
+Copyright (c) 2024 darkroom.engineering. MIT.
+Full grant: licenses/Lenis-MIT.txt.
+Copied from the workspace's pinned Nookwell distribution without changes.
+
+Adapted interaction mechanics
+Nookwell by Usman Khair Din, 2026; canonical source free/nookwell/.
+Menu focus/lock, one-clock Lenis, slim scrollbars and measured details
+were adapted from Nookwell's MIT implementation, itself adapted from
+Taskline Lite (Themesberg 2022; Usman Khair Din adaptation 2026).
+Complete original notices and grants are retained in:
+  licenses/Nookwell-MIT.txt
+  licenses/Taskline-MIT.txt
+No sibling visual shell, stylesheet, business content or photography is used.
+
+Barlow / Barlow Condensed fonts, Jeremy Tribby
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+Official distributions:
+https://github.com/google/fonts/tree/main/ofl/barlow
+https://github.com/google/fonts/tree/main/ofl/barlowcondensed
+Exact downloaded originals:
+https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-Regular.ttf
+  -> assets/fonts/barlow-regular.ttf
+https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-SemiBold.ttf
+  -> assets/fonts/barlow-semibold.ttf
+https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf
+  -> assets/fonts/barlow-condensed-semibold.ttf
+Unmodified font software; local filenames only renamed.
+SIL Open Font License 1.1; full text: licenses/Barlow-OFL.txt.
+Licence origin: https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/OFL.txt
+
+Vehicle photograph
+Local: assets/img/vehicle.jpg (1800 x 1200)
+Exact download URL:
+https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85
+Original image origin:
+https://images.unsplash.com/photo-1503376780353-7e6692767b70
+Licence: https://unsplash.com/license
+Downloaded 26 October 2026; visually inspected before integration.
+Vehicle and road only; no visible people. Photographer identity was not
+verified; no invented attribution is made. The CDN origin is retained.
+The Unsplash License allows use and distribution, including commercially,
+with restrictions on standalone resale and competing image collections.
+It is a separate photo licence, not the code's MIT grant. Incorporated
+here as a workshop/vehicle illustration, not sold as a standalone asset.
+No property, trademark or model releases are supplied by this template.
+Visible vehicle badges belong to their trademark owners; no affiliation
+or endorsement by the manufacturer is implied.
+
+Original artwork
+assets/img/mark.svg, assets/img/vehicle-plan.svg, inline interface SVGs,
+wordmark slash geometry, copy and page composition were made for Pitlane
+Auto by Usman Khair Din. Covered by the template MIT licence. The original
+diagram is illustrative and does not identify parts of a particular model.
